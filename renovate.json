@@ -23,7 +23,8 @@
       "matchPackageNames": [
         "registry.redhat.io/ubi9/ubi-minimal",
         "registry.redhat.io/ubi9/ubi-minimal-pqc",
-        "registry.redhat.io/ubi9/nginx-126"
+        "registry.redhat.io/ubi9/nginx-126",
+        "registry.redhat.io/ubi9-minimal"
       ],
       "matchUpdateTypes": [
         "digest"
