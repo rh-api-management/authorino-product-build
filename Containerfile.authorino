@@ -22,7 +22,7 @@ FROM registry.redhat.io/ubi9-minimal@sha256:969c614c9128a36df6652a1b2a4e8cd20f3b
 #     && microdnf -y clean all
 RUN useradd -u 1000 -s /bin/sh -m -d /home/authorino authorino
 
-LABEL version="0.26.5" \
+LABEL version="0.26.6" \
       summary="The AuthN/AuthZ enforcer. As the external istio authorizer (envoy external authorization serving gRPC service)" \
       description="The AuthN/AuthZ enforcer. As the external istio authorizer (envoy external authorization serving gRPC service)" \
       com.redhat.component="authorino" \
