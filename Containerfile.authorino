@@ -15,7 +15,7 @@ RUN CGO_ENABLED=1 GOEXPERIMENT=strictfipsruntime GO111MODULE=on go build -a -tag
 
 # Use the RHEL9 PQC variant of ubi-minimal, which ships with the system-wide
 # crypto policy set to DEFAULT:PQ (CONNLINK-1566).
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc@sha256:0b6361b44b6bd1f700c0d901eac64b3d3de01cd75c3394028745c65efb351685
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc@sha256:cb64f36e60a5774d1d17f4553ee4661351b6eea5560844927b54b6d604dc32a5
 
 # shadow-utils is required for `useradd, but is already included in the ubi9 go-toolset image, so commenting out for now`
 # RUN PKGS="shadow-utils" \
